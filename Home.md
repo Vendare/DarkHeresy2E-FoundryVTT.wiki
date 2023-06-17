@@ -23,9 +23,10 @@ Examples\
 `game.macro.rollTest("commenLore", "skill", "askellonSector");`\
 `game.macro.rollTest("forbiddenLore", "skill", "theHorusHeresyAndTheLongWar");`
 
-## Fear & Corruption
+## Fear, Corruption & Trauma
 `game.macro.rollTest("fear")`\
-`game.macro.rollTest("corruption)"`
+`game.macro.rollTest("trauma")`\
+`game.macro.rollTest("malignancy")`\
 
 ## Attacks
 Weapon Attacks and Psychic Powers can also be created via Drag and Drop
