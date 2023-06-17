@@ -26,7 +26,7 @@ Examples\
 ## Fear, Corruption & Trauma
 `game.macro.rollTest("fear")`\
 `game.macro.rollTest("trauma")`\
-`game.macro.rollTest("malignancy")`\
+`game.macro.rollTest("malignancy")`
 
 ## Attacks
 Weapon Attacks and Psychic Powers can also be created via Drag and Drop
