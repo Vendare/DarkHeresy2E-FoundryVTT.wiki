@@ -20,7 +20,7 @@ Examples\
 `game.macro.rollTest("<skillname>", "skill", "<specialty>");`
 
 Examples\
-`game.macro.rollTest("commenLore", "skill", "askellonSector");`\
+`game.macro.rollTest("commonLore", "skill", "askellonSector");`\
 `game.macro.rollTest("forbiddenLore", "skill", "theHorusHeresyAndTheLongWar");`
 
 ## Fear, Corruption & Trauma
