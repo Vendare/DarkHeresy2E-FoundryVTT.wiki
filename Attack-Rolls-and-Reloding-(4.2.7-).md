@@ -17,3 +17,5 @@ Evasion rolls also don't factor into the amount of hits rolled for the Burst and
 
 # Reloading
 Instead of a simple message the User is given the option of reloading his weapon by clicking the Button on the chat message. Do note that no ammo reserves are actually considered when reloading since weapon and ammo are not linked. There are no partial reloads, there is no ammo being deducted from the inventory. The Weapons Magazin Value is just reset to maximum. 
+
+![image](https://github.com/Vendare/DarkHeresy2E-FoundryVTT/assets/6638899/048dd780-47d7-446b-ab3a-65a99fb4297f)
