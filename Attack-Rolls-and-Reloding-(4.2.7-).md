@@ -13,6 +13,7 @@ When the Evasion Roll fails Damage can exposed directly from the evasion or the 
 ![image](https://github.com/Vendare/DarkHeresy2E-FoundryVTT/assets/6638899/2fd2a7c7-73e8-4691-9b22-dd32bcd700cb)
 
 Note that the damage result will not change no matter how often you click on the button since it was already rolled with the initial to hit.
+Evasion rolls also don't factor into the amount of hits rolled for the Burst and Full Auto modes.
 
 # Reloading
 Instead of a simple message the User is given the option of reloading his weapon by clicking the Button on the chat message. Do note that no ammo reserves are actually considered when reloading since weapon and ammo are not linked. There are no partial reloads, there is no ammo being deducted from the inventory. The Weapons Magazin Value is just reset to maximum. 
