@@ -2,6 +2,8 @@
 
 The Dark Heresy 2E System contains a Macro Helper that can be accessed to create all the normal Interaction that can also be rolled from the Character Sheet. To use it create a new Macro on the Macro Bar, choose a nice looking icon for it and set type to script. Then copy paste one the options below and adjust the values in the brackets to what you want to roll. The correct names can be found in the [template](https://github.com/Vendare/DarkHeresy2E-FoundryVTT/blob/master/template.json)
 
+For these to work who have to select a Token on the Canvas or have your default Actor set as a Player.
+
 ## Characteristic Check
 `game.macro.rollTest("<charteristicname>");`
 
