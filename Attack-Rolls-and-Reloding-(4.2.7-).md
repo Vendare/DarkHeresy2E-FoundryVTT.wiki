@@ -8,12 +8,14 @@ Clicking on the Evasion Button shows a new Dialog to select which evasion skill 
 
 ![image](https://github.com/Vendare/DarkHeresy2E-FoundryVTT/assets/6638899/55aef108-ca0e-42f3-840f-f6ec03ddc6c3)
 
-When the Evasion Roll fails or does not negate all the hits, Damage can rolled directly from the evasion.
+When the Evasion Roll fails or does not negate all the hits, Damage can rolled directly from the evasion. 
 
 ![image](https://github.com/Vendare/DarkHeresy2E-FoundryVTT/assets/6638899/2fd2a7c7-73e8-4691-9b22-dd32bcd700cb)
 
 From Version 4.2.8 onwards rolling damage from the Evasion also factors the result of the evasion into the amount of Damage Rolls made. 
+Rolling Damage from the Attack itself rolls damage as if no evasion was attempted.
 
+![image](https://github.com/Vendare/DarkHeresy2E-FoundryVTT/assets/6638899/73f0f159-7f8d-4169-9fc0-336209d31654)
 
 
 # Reloading
